@@ -1,0 +1,44 @@
+
+#head{
+    color: skyblue;
+   background-color: red;
+}
+#read{
+    color: red;
+    background-color: white;
+}
+p{
+text-align: center;
+text-transform:lowercase;
+}
+text{
+
+}
+
+
+a{
+    text-decoration: underline;
+}
+#one{
+    background-color: green;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:underline;
+    font-size: larger;
+    font-style: normal;
+}
+
+.two{
+    background-color:yellowgreen;
+    font-size: 25px;
+    font-weight: 900   ;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique;
+}
+button{
+    color: black;
+    background-color:white;
+}
+body{
+    background-color: black;
+}

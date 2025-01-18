@@ -1,0 +1,31 @@
+ul{
+    background-color: green;
+    display: flex;
+    justify-content:space-between;
+
+}
+a{
+    text-decoration:none;
+    color:black;
+    background-color: rgb(255, 0, 221);
+
+}
+li{
+    list-style-type: dec;
+    display: inline;
+    
+}
+.outer{
+    height: 400px;
+    width: 400px;
+    background-color: red;
+    display: flex;
+     justify-content: center;
+     align-items: center;   
+}
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    align-self: flex-start;
+}

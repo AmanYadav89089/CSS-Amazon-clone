@@ -1,0 +1,15 @@
+div{
+    height: 50px;
+    width:50px;
+    background-color: red;
+}
+@media(width:600px){
+    div{
+        background-color: orange;
+    }
+}
+@media  (max-width:6000px){
+    div{
+        background-color: tomato  ;
+    }
+}

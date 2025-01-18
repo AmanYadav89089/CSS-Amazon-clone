@@ -1,0 +1,52 @@
+div{
+    color: brown;
+   background-color:pink; 
+    height: 100px;
+    width: 100px;
+    margin: 2px 4px 6px 8px;
+    padding: 4px 8px 12px 16px;
+    border: 3px dashed darksalmon;
+}
+button{
+    color: black;
+    background-color: white;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+h1{
+    height: 200px;
+    width: 200px;
+    color: green;
+    background-color: black;
+    border: 2px solid red;
+}
+p{color: pink;
+    background-color: blue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

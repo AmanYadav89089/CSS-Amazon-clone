@@ -1,0 +1,13 @@
+div{
+    height: 100px;
+    width: 10%;
+    background-image:url(./flower-photo.jpg.jpg) ;
+    background-size: cover;
+    /* background: height 400px; */
+    /* background: width 40%; */
+    color: white;
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    /* background-color: black; */
+}

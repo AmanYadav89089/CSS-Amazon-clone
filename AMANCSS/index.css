@@ -1,0 +1,42 @@
+*
+{
+    color: blue;
+}
+h3{
+    text-align: center;
+    text-decoration: underline;
+}
+.h1,h2{
+    font-weight: 3000px;
+    text-align: start;
+    text-decoration: overline;
+}
+.rahul{
+    color:red;
+}
+.amit{
+    color: green;
+}
+body{
+    color:red;
+}
+.page1{
+    background-color:wheat;
+} 
+#page2{
+   background-color:wheat; 
+}
+button{
+    color:black;
+    background-color: white;
+}
+p{
+    text-align: center;
+    color:green;
+}
+a{
+    text-decoration:underline;
+}
+#one{
+    font-family: Arial;
+}

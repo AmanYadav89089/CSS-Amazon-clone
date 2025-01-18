@@ -1,0 +1,18 @@
+div{
+    height: 100px;
+    background-color:green;
+width: 100px;
+border-width: 2px;
+border-style: dotted;
+}
+h1{
+    height: auto;
+    background-color: blue;
+    color: red;
+    width: 200px;
+    /* border-width: 5px;
+    border-style: solid;
+    text-decoration: center; */
+    border: 2px solid pink;
+    /* border-color: aqua; */
+}

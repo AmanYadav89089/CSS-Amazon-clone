@@ -1,0 +1,51 @@
+div{
+    height: 150px;
+    width: 150px;
+    /* border-radius: 80%; */
+    background-color: red;
+    border:2px solid black;
+/* transition-property: all; */
+/* transition-duration:2s ; */
+    /* transition-timing-function: steps(4); */
+    /* transition-timing-function: ease-in; */
+    /* transition-delay: 1s; */
+    /* transition: all 2s ease-in 1s; */
+    /* transform: rotate3d(20deg); */
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    /* animation-name:colorAnimate; */
+    /* animation-duration: 2s; */
+    /* animation-timing-function: ease-in;
+     */
+    /* animation-delay: 0s; */
+    /* animation-iteration-count:infinite ; */
+    /* animation-direction: reverse; */
+    animation:colorAnimate 4s ease-in 0s infinite normal;
+}
+@keyframes colorAnimate{
+    0%{
+        left: 0px;
+        background-color:pink;
+    }
+    60%{
+        background-color: blue;
+    }
+    100%{
+        left: 300px;
+        background-color: red;
+        color: whitesmoke;
+    }
+}
+    div:hover{
+        background-color:aqua ;
+         color: white;
+         font-size: 50px;  
+         /* transform: rotate(360deg)   */
+         /* transform: translate(200px, 100px);   */
+         /* transform: skew(45deg); */
+    }
+   /* div:active{ */
+        /* background-color: rgb(255, 0, 0 ); */
+   /* } */
+ 
